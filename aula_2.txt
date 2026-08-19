@@ -1,9 +1,1 @@
-Aula 2 
-Lorena Duarte Campos
-
-sempre que for dar commit, sempre lembrar de colocar -m "mensagem'
-
-#nova_mensagem
-
-#teste_2
 
